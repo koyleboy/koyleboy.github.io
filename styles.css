@@ -132,6 +132,6 @@ footer {
 @keyframes slide-out {
     to {
         transform: translateX(100vw);
-        display: none;
+        visibility: hidden;
     }
 }
