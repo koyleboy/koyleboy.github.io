@@ -7,7 +7,7 @@ class navbar extends HTMLElement {
         fetch('/navbar.html')
             .then(response => response.text())
             .then(html => {
-                this.shadowRoot.innerHTML = html;
+                this.innerHTML = html;
             })
             .catch(error => {
                 console.error('error loading the navbar:', error);

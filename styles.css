@@ -1,20 +1,31 @@
 body * {
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
-    color: white;
+    color: lightgray;
 }
 
 a:link { color: lightblue; }
-a:visited { color: lightgray; }
+a:visited { color: lightblue; }
 a:hover { color: cornflowerblue; }
 a:active { color: blue; }
 a {
-    transition: color 0.2s ease-in-out;
+    transition: color 0.1s ease-in-out;
+}
+
+b:hover { color:aqua; }
+b {
+    color: aquamarine;
+    transition: color 0.1s ease-in-out;
+}
+
+h1:hover, h2:hover, h3:hover, h4:hover, h5:hover, h6:hover {
+    color: lightcoral;
+}
+h1, h2, h3, h4, h5, h6 {
+    color: mediumpurple;
 }
 
 body {
-    background-color: #1a1a1a;
-    margin: 0;
-    padding: 0;
+    background-color: #060224;
 }
 
 nav-bar {
@@ -33,4 +44,10 @@ nav-bar ul {
 
 main {
     width: 70%;
+}
+
+footer {
+    text-align: center;
+    font-size: 0.8em;
+    color: gray;
 }
