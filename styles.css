@@ -119,13 +119,10 @@ main {
 }
 
 footer {
-    display: flexbox;
-    justify-content: center;
-    align-items: center;
     text-align: center;
     color: white;
     height: 10%;
-    background-color: linear-gradient(transparent, black, 90deg);
+    background: linear-gradient(transparent, black, 90deg);
     text-decoration: none;
     font-size: 1.2em;
     position: fixed;
