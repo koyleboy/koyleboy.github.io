@@ -89,18 +89,24 @@ nav-bar {
 main {
     display: inline-block;
     margin-left: 17%;
+    width: auto;
     scrollbar-width: none;
     padding-left: 40px;
 
     section {
         background-color: #1c1642;
-        padding: 0 15px 0 15px;
+        padding: 10px 15px 10px 15px;
         margin-bottom: 10px;
         transition: outline 0.2s ease-in-out;
 
         &:hover {
             outline: solid white 2px;
         }
+    }
+
+    > * {
+        view-transition-name: auto;
+        view-transition-class: main-element;
     }
 }
 
@@ -109,4 +115,20 @@ footer {
     color: white;
     text-decoration: none;
     font-size: 1.2em;
+}
+
+::view-transition-new(.main-element) {
+    animation: slide-in 0.4s ease;
+}
+::view-transition-old(.main-element) {
+    animation: slide-out 0.4s ease;
+    animation-delay: calc(sibling-index() * 0.08s)
+}
+
+@keyframes slide-in {
+    from { transform: translateY(-20vw); }
+}
+
+@keyframes slide-out {
+
 }
