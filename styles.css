@@ -127,10 +127,11 @@ footer {
 
 ::view-transition-new(.main) {
     animation: slide-in 0.8s ease-in-out;
+    animation-delay: var(--page-transition-delay, 0s);
 }
 ::view-transition-old(.main) {
     animation: slide-out 0.8s ease-in-out;
-    animation-delay: calc(sibling-index() * 0.08s);
+    animation-delay: var(--page-transition-delay, 0s);
 }
 
 @keyframes slide-in {

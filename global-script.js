@@ -21,3 +21,8 @@ class navbar extends HTMLElement {
     }
 }
 customElements.define('nav-bar', navbar);
+
+document.querySelectorAll('main > *').forEach((e, i) => {
+    e.style.viewTransitionName = toString(i);
+    e.style.setProperty("--page-transition-delay", `${i * 0.08}s`)
+});
