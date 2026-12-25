@@ -1,6 +1,7 @@
 body * {
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
     color: lightgray;
+    scrollbar-width: none;
 }
 
 a:not(nav-bar a, footer a) {
@@ -90,8 +91,6 @@ main {
     display: inline-block;
     margin-left: 17%;
     width: calc(100% - 17% - 40px);
-    overflow: auto;
-    scrollbar-width: none;
     padding-left: 40px;
 
     section {
@@ -103,11 +102,6 @@ main {
         &:hover {
             outline: solid white 2px;
         }
-    }
-
-    > * {
-        view-transition-name: auto;
-        view-transition-class: main-element;
     }
 }
 
@@ -122,10 +116,10 @@ footer {
     navigation: auto;
 }
 
-::view-transition-new(*.main-element) {
+::view-transition-new(root) {
     animation: slide-in 0.4s ease;
 }
-::view-transition-old(*.main-element) {
+::view-transition-old(root) {
     animation: slide-out 0.4s ease;
     animation-delay: calc(sibling-index() * 0.08s);
 }
