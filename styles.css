@@ -1,5 +1,5 @@
 html {
-    scrollbar-width: none;
+    overflow: visible;
 }
 
 body {
@@ -31,6 +31,10 @@ h1, h2, h3, h4, h5, h6 {
     color: mediumpurple;
     transition: color 0.1s ease-in-out;
     &:hover { color: rgb(160, 130, 219); }
+}
+
+h1 {
+    font-size: 1.2em;
 }
 
 p {
@@ -73,7 +77,7 @@ nav-bar {
                 color: white;
                 text-decoration: none;
                 display: block;
-                font-size: 1.2em;
+                font-size: 1.5em;
                 width: 100%;
                 height: calc(100% + 20px);
             }
@@ -96,6 +100,8 @@ main {
     margin-left: 17%;
     width: calc(100% - 17% - 40px);
     padding-left: 40px;
+    overflow: scroll;
+    scrollbar-width: none;
 
     section {
         background-color: #1c1642;
@@ -115,10 +121,20 @@ main {
 }
 
 footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
     text-align: center;
     color: white;
+    background-image: linear-gradient(transparent, black, 90deg);
     text-decoration: none;
     font-size: 1.2em;
+    position: fixed;
+    bottom: 0; top: auto;
+
+    a, img {
+        transition: opacity 0.3s ease-in-out;
+    }
 }
 
 @view-transition {
@@ -126,12 +142,15 @@ footer {
 }
 
 @keyframes slide-in {
-    from { transform: translateY(-100vw); }
+    from { 
+        transform: translateY(-100vw);
+        visibility: hidden;
+    }
 }
 
 @keyframes slide-out {
     to {
-        transform: translateX(100vw);
+        transform: translateX(100vw), translateY(0);
         visibility: hidden;
     }
 }

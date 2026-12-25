@@ -33,7 +33,7 @@ elements.forEach((e, i) => {
 
 transitionStyle.textContent = [...elements].map((_, i) => `
 ::view-transition-new(element${i}) {
-    animation: slide-in 0.6s ease-in-out;
+    animation: slide-in 0.6s ease-out;
     animation-delay: ${i * 0.08}s;
     animation-fill-mode: forwards;
 }

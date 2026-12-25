@@ -1,0 +1,26 @@
+<footer>
+    <img src='images/down-arrow.svg' alt='scroll down'>
+    <a href='#top'>Back to top</a>
+    <script>
+        const main = document.querySelector('main');
+        const footer = main.querySelector('footer');
+
+        function onResized() {
+            if (main.scrollHeight > window.innerHeight) {
+                footer.style.display = "none";
+            } else {
+                footer.style.display = "flex";
+            }
+        }
+
+        main.addEventListener("scroll", () => {
+            if (main.scrollTop + main.clientHeight >= main.scrollHeight - 1) {
+                footer.a.opacity = 1;
+                footer.img.opacity = 0;
+            } else {
+                footer.a.opacity = 0;
+                footer.img.opacity = 1;
+            }
+        });
+    </script>
+</footer>
