@@ -8,6 +8,11 @@ class navbar extends HTMLElement {
             .then(response => response.text())
             .then(html => {
                 this.innerHTML = html;
+                const currentPage = window.location.pathname;
+                const currentPageLink = this.querySelector(`a[href="${currentPage}"]`);
+                if (currentPageLink) {
+                    currentPageLink.classList.add('active');
+                }
             })
             .catch(error => {
                 console.error('error loading the navbar:', error);

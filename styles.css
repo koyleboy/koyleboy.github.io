@@ -3,27 +3,26 @@ body * {
     color: lightgray;
 }
 
-a:link { color: rgb(111, 201, 231); }
-a:visited { color: rgb(111, 201, 231); }
-a:hover { color: rgb(100, 149, 237); }
-a:active { color: rgb(78, 78, 223); }
-a {
+a:not(nav-bar a) {
     transition: color 0.1s ease-in-out;
+    &:link { color: rgb(111, 201, 231); }
+    &:visited { color: rgb(111, 201, 231); }
+    &:hover { color: rgb(100, 149, 237); }
+    &:active { color: rgb(78, 78, 223); }
 }
 
-b:hover { color: rgb(142, 255, 217); }
 b {
     color: aquamarine;
     transition: color 0.1s ease-in-out;
     font-weight: 300;
+    &:hover { color: rgb(142, 255, 217); }
 }
 
-h1:hover, h2:hover, h3:hover, h4:hover, h5:hover, h6:hover {
-    color: rgb(160, 130, 219);
-}
 h1, h2, h3, h4, h5, h6 {
     color: mediumpurple;
     transition: color 0.1s ease-in-out;
+
+    &:hover { color: rgb(160, 130, 219); }
 }
 
 body {
@@ -32,25 +31,54 @@ body {
 
 nav-bar {
     display: inline-block;
-    width: 30%;
+    width: 10%;
     height: 100%;
     top: 0; left: 0;
     position: fixed;
-    outline: solide white 5px;
-}
+    outline: solid white 7px;
 
-nav-bar a {
-    color: white;
-}
+    img {
+        display: block;
+        margin: auto;
+        width: 80%;
+        aspect-ratio: 1/1;
+        border-radius: 50%;
+    }
 
-nav-bar ul {
-    list-style-type: none;
-    padding: 0;
+    ul {
+        list-style-type: none;
+        padding: auto 30px auto 30px;
+
+        li {
+            padding: 10px auto 10px auto;
+            text-align: center;
+            border: solid white 1px;
+            border-radius: 5px;
+
+            a {
+                color: white;
+                text-decoration: none;
+                font-size: 1.2em;
+            }
+
+            &:hover {
+                background-color: rgb(111, 201, 231);
+                color: black;
+                transition: background-color 0.1s ease-in-out, color 0.1s ease-in-out;
+            }
+        }
+
+        .active {
+            background-color: rgb(111, 201, 231);
+            color: black;
+        }
+    }
 }
 
 main {
     display: inline-block;
-    margin-left: 30%;
+    margin-left: 10%;
+    scrollbar-width: none;
 }
 
 footer {
