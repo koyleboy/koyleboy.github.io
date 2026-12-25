@@ -21,23 +21,3 @@ class navbar extends HTMLElement {
     }
 }
 customElements.define('nav-bar', navbar);
-
-const transitionStyles = document.createElement('style');
-const elements = document.querySelectorAll('main > *');
-
-elements.forEach((e, i) => {
-    e.style.viewTransitionName = `element${i}`;
-});
-
-transitionStyles.textContent = [...elements].map((_, i) => `
-::view-transition-new(.main) {
-    animation: slide-in 0.8s ease-in-out;
-    animation-delay: ${i * 0.08}s;
-}
-::view-transition-old(.main) {
-    animation: slide-out 0.8s ease-in-out;
-    animation-delay: ${i * 0.08}s;
-}
-`).join('\n');
-
-document.head.appendChild(transitionStyles);
