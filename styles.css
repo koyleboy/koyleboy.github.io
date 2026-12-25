@@ -1,7 +1,11 @@
+body {
+    background-color: #110e25;
+    scrollbar-width: none;
+}
+
 body * {
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
     color: lightgray;
-    scrollbar-width: none;
 }
 
 a:not(nav-bar a, footer a) {
@@ -27,10 +31,6 @@ h1, h2, h3, h4, h5, h6 {
 
 p {
     font-size: 1.2em;
-}
-
-body {
-    background-color: #110e25;
 }
 
 nav-bar {
@@ -105,7 +105,7 @@ main {
     }
 
     > * {
-        view-transition-class: main-element;
+        view-transition-name: main-element;
     }
 }
 
@@ -119,11 +119,11 @@ footer {
 @view-transition {
     navigation: auto;
 }
-/* please work i swear to god */
-::view-transition-new(.main-element) {
+/* please work i swear to god please bro css im begging you */
+::view-transition-new(main-element) {
     animation: slide-in 0.8s ease;
 }
-::view-transition-old(.main-element) {
+::view-transition-old(main-element) {
     animation: slide-out 0.8s ease;
     animation-delay: calc(sibling-index() * 0.08s);
 }
