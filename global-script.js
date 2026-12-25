@@ -41,3 +41,5 @@ transitionStyle.textContent = [...elements].map((_, i) => `
     animation-delay: ${i * 0.08}s;
 }
 `).join('\n');
+
+document.head.appendChild(transitionStyle);
