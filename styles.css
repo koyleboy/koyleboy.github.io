@@ -101,18 +101,19 @@ main {
         background-color: #1c1642;
         padding: 5px 15px 10px 15px;
         margin-bottom: 10px;
-        transition: outline 0.4s ease-in-out;
+        outline: solid white 0px;
+        transition: outline-width 0.4s ease-in-out;
 
         &:hover {
-            outline: solid white 2px;
+            outline-width: 2px;
         }
     }
 
     > * {
-        ::view-transition-new {
+        &::view-transition-new {
             animation: slide-in 0.8s ease-in-out;
         }
-        ::view-transition-old {
+        &::view-transition-old {
             animation: slide-out 0.8s ease-in-out;
             animation-delay: calc(sibling-index() * 0.08s);
         }
