@@ -95,8 +95,6 @@ main {
     margin-left: 17%;
     width: calc(100% - 17% - 40px);
     padding-left: 40px;
-    min-height: 100%;
-    view-transition-name: main;
 
     section {
         background-color: #1c1642;
@@ -108,6 +106,10 @@ main {
         &:hover {
             outline-color: white;
         }
+    }
+
+    > * {
+        view-transition-class: main;
     }
 }
 
@@ -122,16 +124,16 @@ footer {
     navigation: auto;
 }
 
-::view-transition-new(main) {
+::view-transition-new(.main) {
     animation: slide-in 0.8s ease-in-out;
 }
-::view-transition-old(main) {
+::view-transition-old(.main) {
     animation: slide-out 0.8s ease-in-out;
     animation-delay: calc(sibling-index() * 0.08s);
 }
 
 @keyframes slide-in {
-    from { transform: translateY(-20vw); }
+    from { transform: translateY(-40vw); }
 }
 
 @keyframes slide-out {
