@@ -96,26 +96,17 @@ main {
     width: calc(100% - 17% - 40px);
     padding-left: 40px;
     min-height: 100%;
+    view-transition-name: main;
 
     section {
         background-color: #1c1642;
         padding: 5px 15px 10px 15px;
         margin-bottom: 10px;
-        outline: solid white 0px;
-        transition: outline-width 0.4s ease-in-out;
+        outline: solid transparent 2px;
+        transition: outline-color 0.2s ease-in-out;
 
         &:hover {
-            outline-width: 2px;
-        }
-    }
-
-    > * {
-        &::view-transition-new {
-            animation: slide-in 0.8s ease-in-out;
-        }
-        &::view-transition-old {
-            animation: slide-out 0.8s ease-in-out;
-            animation-delay: calc(sibling-index() * 0.08s);
+            outline-color: white;
         }
     }
 }
@@ -129,6 +120,14 @@ footer {
 
 @view-transition {
     navigation: auto;
+}
+
+::view-transition-new(main) {
+    animation: slide-in 0.8s ease-in-out;
+}
+::view-transition-old(main) {
+    animation: slide-out 0.8s ease-in-out;
+    animation-delay: calc(sibling-index() * 0.08s);
 }
 
 @keyframes slide-in {
