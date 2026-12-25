@@ -12,7 +12,7 @@ class navbar extends HTMLElement {
                 const currentPageLink = this.querySelector(`a[href="${currentPage}"]`);
                 if (currentPageLink) {
                     currentPageLink.parentElement.classList.add('active');
-                    currentPageLink.href = "";
+                    currentPageLink.onclick = 'return false;';
                 }
             })
             .catch(error => {
@@ -22,7 +22,22 @@ class navbar extends HTMLElement {
 }
 customElements.define('nav-bar', navbar);
 
-document.querySelectorAll('main > *').forEach((e, i) => {
+const transitionStyles = document.createElement('style');
+const elements = document.querySelectorAll('main > *');
+
+elements.forEach((e, i) => {
     e.style.viewTransitionName = `element${i}`;
-    e.style.setProperty("--page-transition-delay", `${i * 0.08}s`)
 });
+
+transitionStyles.textContent = [...elements].map((_, i) => `
+::view-transition-new(.main) {
+    animation: slide-in 0.8s ease-in-out;
+    animation-delay: ${i * 0.08}s;
+}
+::view-transition-old(.main) {
+    animation: slide-out 0.8s ease-in-out;
+    animation-delay: ${i * 0.08}s;
+}
+`).join('\n');
+
+document.head.appendChild(transitionStyles);

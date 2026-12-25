@@ -124,15 +124,6 @@ footer {
     navigation: auto;
 }
 
-::view-transition-new(.main) {
-    animation: slide-in 0.8s ease-in-out;
-    animation-delay: var(--page-transition-delay, 0s);
-}
-::view-transition-old(.main) {
-    animation: slide-out 0.8s ease-in-out;
-    animation-delay: var(--page-transition-delay, 0s);
-}
-
 @keyframes slide-in {
     from { transform: translateY(-40vw); }
 }
