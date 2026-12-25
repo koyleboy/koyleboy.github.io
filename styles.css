@@ -3,7 +3,7 @@ body * {
     color: lightgray;
 }
 
-a:not(nav-bar a) {
+a:not(nav-bar a, footer a) {
     transition: color 0.1s ease-in-out;
     &:link { color: rgb(111, 201, 231); }
     &:visited { color: rgb(111, 201, 231); }
@@ -14,18 +14,22 @@ a:not(nav-bar a) {
 b {
     color: aquamarine;
     transition: color 0.1s ease-in-out;
-    font-weight: 300;
+    font-weight: 450;
     &:hover { color: rgb(142, 255, 217); }
 }
 
-h1, h2, h3, h4, h5, h6 {
+h1:not(nav-bar h1), h2, h3, h4, h5, h6 {
     color: mediumpurple;
     transition: color 0.1s ease-in-out;
     &:hover { color: rgb(160, 130, 219); }
 }
 
+p {
+    font-size: 1.2em;
+}
+
 body {
-    background-color: #100d24;
+    background-color: #110e25;
 }
 
 nav-bar {
@@ -56,7 +60,6 @@ nav-bar {
         padding: 0 30px 0 30px;
 
         li {
-            padding: 10px 0 10px 0;
             margin-bottom: 5px;
             text-align: center;
             border: solid white 1px;
@@ -66,6 +69,8 @@ nav-bar {
                 color: white;
                 text-decoration: none;
                 font-size: 1.2em;
+                width: 100%;
+                height: 100% + 20px;
             }
 
             &:hover {
@@ -87,13 +92,16 @@ main {
     margin-left: 17%;
     scrollbar-width: none;
     padding-left: 40px;
+
+    section {
+        background-color: #1c1642;
+        padding: 15px;
+    }
 }
 
 footer {
     text-align: center;
-    font-size: 0.8em;
-    color: gray;
-    position: absolute;
-    bottom: 0;
-    top: auto;
+    color: white;
+    text-decoration: none;
+    font-size: 1.2em;
 }
