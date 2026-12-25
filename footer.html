@@ -1,5 +1,5 @@
 <footer>
-    <img src='images/down-arrow.svg' alt='scroll down'>
+    <img src='images/down-arrow.png' alt='scroll down'>
     <a href='#top'>Back to top</a>
     <script>
         const main = document.querySelector('main');
@@ -15,16 +15,16 @@
 
         onResized();
         window.onresize = onResized;
-        footer.a.opacity = 0;
-        footer.img.opacity = 1;
+        footer.a.style.opacity = "0";
+        footer.img.style.opacity = "1";
 
         window.addEventListener("scroll", () => {
             if (window.scrollY + window.innerHeight >= document.body.scrollHeight) {
-                footer.a.opacity = 1;
-                footer.img.opacity = 0;
+                footer.a.style.opacity = "1";
+                footer.img.style.opacity = "0";
             } else {
-                footer.a.opacity = 0;
-                footer.img.opacity = 1;
+                footer.a.style.opacity = "0";
+                footer.img.style.opacity = "1";
             }
         });
     </script>
