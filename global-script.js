@@ -31,7 +31,7 @@ elements.forEach((e, i) => {
     e.style.viewTransitionName = `element${i}`;
 });
 
-transitionStyle.textContent = elements.forEach((_, i) => `
+transitionStyle.textContent = [...elements].map((_, i) => `
 ::view-transition-new(element${i}) {
     animation: slide-in 0.5s ease-in-out;
     animation-delay: ${i * 0.08}s;
