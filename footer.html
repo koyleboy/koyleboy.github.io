@@ -1,30 +1,32 @@
 <footer>
-    <img src='images/down-arrow.png' alt='scroll down'>
+    <img src='/images/down-arrow.png' alt='scroll down'>
     <a href='#top'>Back to top</a>
     <script>
         const main = document.querySelector('main');
         const footer = main.querySelector('footer');
+        const a = footer.querySelector('a');
+        const img = footer.querySelector('img');
 
         function onResized() {
             if (main.scrollHeight > window.innerHeight) {
                 footer.style.display = "none";
             } else {
-                footer.style.display = "flex";
+                footer.style.display = "block";
             }
         }
 
         onResized();
         window.onresize = onResized;
-        footer.a.style.opacity = "0";
-        footer.img.style.opacity = "1";
+        a.style.opacity = "0";
+        img.style.opacity = "1";
 
         window.addEventListener("scroll", () => {
             if (window.scrollY + window.innerHeight >= document.body.scrollHeight) {
-                footer.a.style.opacity = "1";
-                footer.img.style.opacity = "0";
+                a.style.opacity = "1";
+                img.style.opacity = "0";
             } else {
-                footer.a.style.opacity = "0";
-                footer.img.style.opacity = "1";
+                a.style.opacity = "0";
+                img.style.opacity = "1";
             }
         });
     </script>
