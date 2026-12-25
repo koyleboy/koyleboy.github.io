@@ -89,7 +89,8 @@ nav-bar {
 main {
     display: inline-block;
     margin-left: 17%;
-    width: auto;
+    width: calc(100% - 17% - 40px);
+    overflow: auto;
     scrollbar-width: none;
     padding-left: 40px;
 
@@ -121,10 +122,10 @@ footer {
     navigation: auto;
 }
 
-::view-transition-new(.main-element) {
+::view-transition-new(*.main-element) {
     animation: slide-in 0.4s ease;
 }
-::view-transition-old(.main-element) {
+::view-transition-old(*.main-element) {
     animation: slide-out 0.4s ease;
     animation-delay: calc(sibling-index() * 0.08s);
 }
