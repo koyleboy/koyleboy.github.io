@@ -24,7 +24,7 @@ class navbar extends HTMLElement {
 }
 customElements.define('nav-bar', navbar);
 
-const elements = document.body.querySelectorAll('main > a');
+const elements = document.body.querySelectorAll('main > *');
 const transitionStyle = document.createElement('style');
 
 elements.forEach((e, i) => {
