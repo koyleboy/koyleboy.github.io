@@ -1,5 +1,5 @@
 html {
-    overflow: visible;
+    scrollbar-width: none;
 }
 
 body {
@@ -34,7 +34,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 h1 {
-    font-size: 1.2em;
+    font-size: 2.5em;
 }
 
 p {
@@ -100,8 +100,6 @@ main {
     margin-left: 17%;
     width: calc(100% - 17% - 40px);
     padding-left: 40px;
-    overflow: scroll;
-    scrollbar-width: none;
 
     section {
         background-color: #1c1642;

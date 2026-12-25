@@ -13,8 +13,8 @@
             }
         }
 
-        main.addEventListener("scroll", () => {
-            if (main.scrollTop + main.clientHeight >= main.scrollHeight - 1) {
+        window.addEventListener("scroll", () => {
+            if (window.scrollY + window.innerHeight >= document.body.scrollHeight) {
                 footer.a.opacity = 1;
                 footer.img.opacity = 0;
             } else {

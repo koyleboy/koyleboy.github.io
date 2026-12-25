@@ -18,7 +18,7 @@ class navbar extends HTMLElement {
                 }
             })
             .catch(error => {
-                console.error('error loading the navbar:', error);
+                console.error('error loading the navbar: ', error);
             });
     }
 }
@@ -45,3 +45,12 @@ transitionStyle.textContent = [...elements].map((_, i) => `
 `).join('\n');
 
 document.head.appendChild(transitionStyle);
+
+fetch('/footer.html')
+    .then(response => response.text())
+    .then(html => {
+        document.body.main.innerHTML += html;
+    })
+    .catch(error => {
+        console.error('error loading the footer: ', error)
+    });
