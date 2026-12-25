@@ -117,12 +117,16 @@ footer {
     font-size: 1.2em;
 }
 
+@view-transition {
+    navigation: auto;
+}
+
 ::view-transition-new(.main-element) {
     animation: slide-in 0.4s ease;
 }
 ::view-transition-old(.main-element) {
     animation: slide-out 0.4s ease;
-    animation-delay: calc(sibling-index() * 0.08s)
+    animation-delay: calc(sibling-index() * 0.08s);
 }
 
 @keyframes slide-in {
@@ -130,5 +134,5 @@ footer {
 }
 
 @keyframes slide-out {
-
+    to {transform: translateX(100vw);}
 }
