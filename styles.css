@@ -123,3 +123,11 @@ footer {
 @view-transition {
     navigation: auto;
 }
+
+@keyframes slide-in {
+    from { transform: translateY(-100vw); }
+}
+
+@keyframes slide-out {
+    to {transform: translateX(100vw);}
+}
