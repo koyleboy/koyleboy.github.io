@@ -31,11 +31,12 @@ body {
 
 nav-bar {
     display: inline-block;
-    width: 10%;
+    width: 17%;
+    padding: 10px;
     height: 100%;
     top: 0; left: 0;
     position: fixed;
-    outline: solid white 7px;
+    outline: solid white 4px;
 
     img {
         display: block;
@@ -51,6 +52,7 @@ nav-bar {
 
         li {
             padding: 10px auto 10px auto;
+            margin-bottom: 5px;
             text-align: center;
             border: solid white 1px;
             border-radius: 5px;
@@ -77,12 +79,16 @@ nav-bar {
 
 main {
     display: inline-block;
-    margin-left: 10%;
+    margin-left: 17%;
     scrollbar-width: none;
+    padding-left: 20px;
 }
 
 footer {
     text-align: center;
     font-size: 0.8em;
     color: gray;
+    position: absolute;
+    bottom: 0;
+    top: auto;
 }

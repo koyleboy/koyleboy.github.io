@@ -11,7 +11,7 @@ class navbar extends HTMLElement {
                 const currentPage = window.location.pathname;
                 const currentPageLink = this.querySelector(`a[href="${currentPage}"]`);
                 if (currentPageLink) {
-                    currentPageLink.classList.add('active');
+                    currentPageLink.parentElement.classList.add('active');
                 }
             })
             .catch(error => {
