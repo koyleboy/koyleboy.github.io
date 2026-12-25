@@ -14,8 +14,9 @@
         }
 
         onResized();
-
         window.onresize = onResized;
+        footer.a.opacity = 0;
+        footer.img.opacity = 1;
 
         window.addEventListener("scroll", () => {
             if (window.scrollY + window.innerHeight >= document.body.scrollHeight) {

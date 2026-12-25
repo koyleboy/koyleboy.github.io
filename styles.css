@@ -112,17 +112,15 @@ main {
             outline-color: white;
         }
     }
-
-    > * {
-        view-transition-class: main;
-    }
 }
 
 footer {
     text-align: center;
     color: white;
     height: 10%;
-    background: linear-gradient(transparent, black, 90deg);
+    width: 100%;
+
+    background: linear-gradient(to down, transparent, black);
     text-decoration: none;
     font-size: 1.2em;
     position: fixed;
@@ -130,6 +128,11 @@ footer {
 
     a, img {
         transition: opacity 0.3s ease-in-out;
+    }
+
+    img {
+        max-width: 50px;
+        aspect-ratio: 1/1;
     }
 }
 
