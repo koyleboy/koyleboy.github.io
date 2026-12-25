@@ -103,6 +103,10 @@ main {
             outline: solid white 2px;
         }
     }
+
+    > * {
+        view-transition-class: main-element;
+    }
 }
 
 footer {
@@ -115,12 +119,12 @@ footer {
 @view-transition {
     navigation: auto;
 }
-
-::view-transition-new(root) {
-    animation: slide-in 0.4s ease;
+/* please work i swear to god */
+::view-transition-new(.main-element) {
+    animation: slide-in 0.8s ease;
 }
-::view-transition-old(root) {
-    animation: slide-out 0.4s ease;
+::view-transition-old(.main-element) {
+    animation: slide-out 0.8s ease;
     animation-delay: calc(sibling-index() * 0.08s);
 }
 
