@@ -124,10 +124,11 @@ footer {
 }
 /* please work i swear to god please bro css im begging you oh my god just work vro how hard is it to just work*/
 /* AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA */
-::view-transition-new(*.main-element) {
+/* "if the code works, dont touch it" dawwg its not even working in the first place*/
+::view-transition-new(.main-element) {
     animation: slide-in 0.8s ease-in-out;
 }
-::view-transition-old(*.main-element) {
+::view-transition-old(.main-element) {
     animation: slide-out 0.8s ease-in-out;
     animation-delay: calc(sibling-index() * 0.08s);
 }
