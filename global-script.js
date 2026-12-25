@@ -33,11 +33,11 @@ elements.forEach((e, i) => {
 
 transitionStyle.textContent = [...elements].map((_, i) => `
 ::view-transition-new(element${i}) {
-    animation: slide-in 0.5s ease-in-out;
+    animation: slide-in 0.6s ease-in-out;
     animation-delay: ${i * 0.08}s;
 }
 ::view-transition-old(element${i}) {
-    animation: slide-out 0.5s ease-in-out;
+    animation: slide-out 0.5s cubic-bezier(0.36, 0, 0.66, -0.56);
     animation-delay: ${i * 0.08}s;
 }
 `).join('\n');

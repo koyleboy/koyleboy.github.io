@@ -130,5 +130,8 @@ footer {
 }
 
 @keyframes slide-out {
-    to {transform: translateX(100vw);}
+    to {
+        transform: translateX(100vw);
+        display: none;
+    }
 }
