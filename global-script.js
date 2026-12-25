@@ -24,32 +24,10 @@ class navbar extends HTMLElement {
 }
 customElements.define('nav-bar', navbar);
 
-const elements = document.body.querySelectorAll('main > *');
-const transitionStyle = document.createElement('style');
-
-elements.forEach((e, i) => {
-    e.style.viewTransitionName = `element${i}`;
-});
-
-transitionStyle.textContent = [...elements].map((_, i) => `
-::view-transition-new(element${i}) {
-    animation: slide-in 0.6s ease-out;
-    animation-delay: ${i * 0.08}s;
-    animation-fill-mode: forwards;
-}
-::view-transition-old(element${i}) {
-    animation: slide-out 0.4s cubic-bezier(0.36, 0, 0.66, -0.2);
-    animation-delay: ${i * 0.08}s;
-    animation-fill-mode: forwards;
-}
-`).join('\n');
-
-document.head.appendChild(transitionStyle);
-
 fetch('/footer.html')
     .then(response => response.text())
     .then(html => {
-        document.body.main.innerHTML += html;
+        document.body.querySelector("main").innerHTML += html;
     })
     .catch(error => {
         console.error('error loading the footer: ', error)

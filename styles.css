@@ -138,17 +138,3 @@ footer {
 @view-transition {
     navigation: auto;
 }
-
-@keyframes slide-in {
-    from { 
-        transform: translateY(-100vw);
-        visibility: hidden;
-    }
-}
-
-@keyframes slide-out {
-    to {
-        transform: translateX(100vw), translateY(0);
-        visibility: hidden;
-    }
-}
